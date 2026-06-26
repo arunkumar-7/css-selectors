@@ -1,0 +1,66 @@
+/* 1 Universal Selector */
+* {
+  font-family: Arial;
+  margin: 5px;
+}
+
+/* 2 Element Selector */
+p {
+  color: blue;
+}
+
+/* 3 ID Selector */
+#main-title {
+  color: red;
+}
+
+/* 4 Class Selector */
+.highlight {
+  background-color: yellow;
+}
+
+/* 5 Group Selector */
+h1,
+h2 {
+  text-align: center;
+}
+
+/* 6 Descendant Selector */
+div p {
+  color: green;
+}
+
+/* 7 Child Selector */
+div > p {
+  font-weight: bold;
+}
+
+/* 8 Adjacent Sibling Selector */
+h2 + p {
+  background-color: lightgray;
+}
+
+/* 9 General Sibling Selector */
+h2 ~ p {
+  font-style: italic;
+}
+
+/* 10 Attribute Selector */
+input[type="text"] {
+  border: 2px solid black;
+}
+
+/* 11 Pseudo-class Selector */
+button:hover {
+  background-color: orange;
+}
+
+/* 12 Pseudo-element Selector */
+p::first-letter {
+  font-size: 25px;
+}
+
+/* Extra pseudo-class */
+li:first-child {
+  color: purple;
+}
